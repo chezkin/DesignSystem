@@ -1,0 +1,333 @@
+/* Switch Component Styles */
+.switchWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3, 0.75rem);
+  cursor: pointer;
+}
+
+.switchWrapper.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  background-color: var(--color-gray-200, #e5e7eb);
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: background-color var(--transition-fast, 150ms ease);
+}
+
+.switch:focus {
+  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline-offset: 2px;
+}
+
+.switch:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.switch.checked {
+  background-color: var(--color-primary-500, #3b82f6);
+}
+
+.switch.checked:hover:not(:disabled) {
+  background-color: var(--color-primary-600, #2563eb);
+}
+
+.switch:hover:not(:disabled):not(.checked) {
+  background-color: var(--color-gray-300, #d1d5db);
+}
+
+.switchThumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform var(--transition-fast, 150ms ease);
+  box-shadow: var(--shadow-sm, 0 1px 2px 0 rgb(0 0 0 / 0.05));
+}
+
+.switch.checked .switchThumb {
+  transform: translateX(20px);
+}
+
+/* Size variants */
+.small {
+  width: 36px;
+  height: 20px;
+}
+
+.small .switchThumb {
+  width: 16px;
+  height: 16px;
+}
+
+.small.checked .switchThumb {
+  transform: translateX(16px);
+}
+
+.large {
+  width: 52px;
+  height: 28px;
+}
+
+.large .switchThumb {
+  width: 24px;
+  height: 24px;
+}
+
+.large.checked .switchThumb {
+  transform: translateX(24px);
+}
+
+.switchLabel {
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-base, 1rem);
+  font-weight: var(--font-weight-medium, 500);
+  color: var(--color-text, #111827);
+  line-height: var(--line-height-tight, 1.25);
+  user-select: none;
+}
+
+.switchLabel.disabled {
+  color: var(--color-text-muted, #6b7280);
+}
+
+/* Checkbox Component Styles */
+.checkboxWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-3, 0.75rem);
+  cursor: pointer;
+  position: relative;
+}
+
+.checkboxWrapper.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.checkbox {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-gray-300, #d1d5db);
+  border-radius: var(--radius-base, 0.25rem);
+  background-color: var(--color-background, #ffffff);
+  cursor: pointer;
+  transition: all var(--transition-fast, 150ms ease);
+  flex-shrink: 0;
+}
+
+.checkbox:focus {
+  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline-offset: 2px;
+}
+
+.checkbox:hover:not(:disabled):not(.checked) {
+  border-color: var(--color-gray-400, #9ca3af);
+}
+
+.checkbox.checked {
+  background-color: var(--color-primary-500, #3b82f6);
+  border-color: var(--color-primary-500, #3b82f6);
+}
+
+.checkbox.checked:hover:not(:disabled) {
+  background-color: var(--color-primary-600, #2563eb);
+  border-color: var(--color-primary-600, #2563eb);
+}
+
+.checkbox.indeterminate {
+  background-color: var(--color-primary-500, #3b82f6);
+  border-color: var(--color-primary-500, #3b82f6);
+}
+
+.checkbox.indeterminate:hover:not(:disabled) {
+  background-color: var(--color-primary-600, #2563eb);
+  border-color: var(--color-primary-600, #2563eb);
+}
+
+.checkbox.error {
+  border-color: var(--color-error-500, #ef4444);
+}
+
+.checkbox.error:focus {
+  outline-color: var(--color-error-500, #ef4444);
+}
+
+.checkboxIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  opacity: 0;
+  transition: opacity var(--transition-fast, 150ms ease);
+}
+
+.checkbox.checked .checkboxIcon,
+.checkbox.indeterminate .checkboxIcon {
+  opacity: 1;
+}
+
+.checkboxLabel {
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-base, 1rem);
+  color: var(--color-text, #111827);
+  line-height: var(--line-height-normal, 1.5);
+  user-select: none;
+}
+
+.checkboxLabel.disabled {
+  color: var(--color-text-muted, #6b7280);
+}
+
+/* Size variants for checkbox */
+.checkboxSmall {
+  width: 16px;
+  height: 16px;
+}
+
+.checkboxLarge {
+  width: 24px;
+  height: 24px;
+}
+
+/* Radio Component Styles */
+.radioWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-3, 0.75rem);
+  cursor: pointer;
+}
+
+.radioWrapper.disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.radio {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-gray-300, #d1d5db);
+  border-radius: 50%;
+  background-color: var(--color-background, #ffffff);
+  cursor: pointer;
+  transition: all var(--transition-fast, 150ms ease);
+  flex-shrink: 0;
+}
+
+.radio:focus {
+  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline-offset: 2px;
+}
+
+.radio:hover:not(:disabled):not(.checked) {
+  border-color: var(--color-gray-400, #9ca3af);
+}
+
+.radio.checked {
+  border-color: var(--color-primary-500, #3b82f6);
+}
+
+.radio.checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary-500, #3b82f6);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.radio.error {
+  border-color: var(--color-error-500, #ef4444);
+}
+
+.radio.error:focus {
+  outline-color: var(--color-error-500, #ef4444);
+}
+
+.radioLabel {
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-base, 1rem);
+  color: var(--color-text, #111827);
+  line-height: var(--line-height-normal, 1.5);
+  user-select: none;
+}
+
+.radioLabel.disabled {
+  color: var(--color-text-muted, #6b7280);
+}
+
+/* Size variants for radio */
+.radioSmall {
+  width: 16px;
+  height: 16px;
+}
+
+.radioSmall.checked::after {
+  width: 6px;
+  height: 6px;
+}
+
+.radioLarge {
+  width: 24px;
+  height: 24px;
+}
+
+.radioLarge.checked::after {
+  width: 10px;
+  height: 10px;
+}
+
+/* Radio Group Styles */
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3, 0.75rem);
+}
+
+.radioGroup.horizontal {
+  flex-direction: row;
+  gap: var(--spacing-6, 1.5rem);
+}
+
+.radioGroupLabel {
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-sm, 0.875rem);
+  font-weight: var(--font-weight-medium, 500);
+  color: var(--color-text, #111827);
+  line-height: var(--line-height-tight, 1.25);
+  margin-bottom: var(--spacing-2, 0.5rem);
+}
+
+.required {
+  color: var(--color-error-500, #ef4444);
+  margin-left: var(--spacing-1, 0.25rem);
+}
+
+.helperText {
+  font-size: var(--font-size-sm, 0.875rem);
+  line-height: var(--line-height-normal, 1.5);
+  color: var(--color-text-muted, #6b7280);
+  margin-top: var(--spacing-2, 0.5rem);
+}
+
+.helperText.error {
+  color: var(--color-error-500, #ef4444);
+}
