@@ -1,0 +1,176 @@
+.inputWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2, 0.5rem);
+}
+
+.label {
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-sm, 0.875rem);
+  font-weight: var(--font-weight-medium, 500);
+  color: var(--color-text, #111827);
+  line-height: var(--line-height-tight, 1.25);
+}
+
+.required {
+  color: var(--color-error-500, #ef4444);
+  margin-left: var(--spacing-1, 0.25rem);
+}
+
+.inputContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--color-border, #e5e7eb);
+  border-radius: var(--radius-md, 0.375rem);
+  padding: var(--spacing-3, 0.75rem) var(--spacing-4, 1rem);
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-base, 1rem);
+  line-height: var(--line-height-normal, 1.5);
+  color: var(--color-text, #111827);
+  background-color: var(--color-background, #ffffff);
+  transition: all var(--transition-fast, 150ms ease);
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--color-text-muted, #6b7280);
+}
+
+.input:focus {
+  border-color: var(--color-primary-500, #3b82f6);
+  box-shadow: 0 0 0 3px var(--color-primary-100, rgba(59, 130, 246, 0.1));
+}
+
+.input:hover:not(:focus):not(:disabled) {
+  border-color: var(--color-gray-300, #d1d5db);
+}
+
+.input:disabled {
+  background-color: var(--color-gray-50, #f9fafb);
+  color: var(--color-text-muted, #6b7280);
+  cursor: not-allowed;
+}
+
+/* Size variants */
+.small {
+  padding: var(--spacing-2, 0.5rem) var(--spacing-3, 0.75rem);
+  font-size: var(--font-size-sm, 0.875rem);
+  height: 2rem;
+}
+
+.medium {
+  padding: var(--spacing-3, 0.75rem) var(--spacing-4, 1rem);
+  font-size: var(--font-size-base, 1rem);
+  height: 2.5rem;
+}
+
+.large {
+  padding: var(--spacing-4, 1rem) var(--spacing-5, 1.25rem);
+  font-size: var(--font-size-lg, 1.125rem);
+  height: 3rem;
+}
+
+/* State variants */
+.error {
+  border-color: var(--color-error-500, #ef4444);
+}
+
+.error:focus {
+  border-color: var(--color-error-500, #ef4444);
+  box-shadow: 0 0 0 3px var(--color-error-50, rgba(239, 68, 68, 0.1));
+}
+
+.success {
+  border-color: var(--color-success-500, #10b981);
+}
+
+.success:focus {
+  border-color: var(--color-success-500, #10b981);
+  box-shadow: 0 0 0 3px var(--color-success-50, rgba(16, 185, 129, 0.1));
+}
+
+/* Icon styles */
+.leftIcon {
+  position: absolute;
+  left: var(--spacing-3, 0.75rem);
+  color: var(--color-text-muted, #6b7280);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+
+.rightIcon {
+  position: absolute;
+  right: var(--spacing-3, 0.75rem);
+  color: var(--color-text-muted, #6b7280);
+  display: flex;
+  align-items: center;
+}
+
+.rightIconButton {
+  background: none;
+  border: none;
+  padding: var(--spacing-1, 0.25rem);
+  cursor: pointer;
+  color: var(--color-text-muted, #6b7280);
+  transition: color var(--transition-fast, 150ms ease);
+  border-radius: var(--radius-sm, 0.125rem);
+  display: flex;
+  align-items: center;
+}
+
+.rightIconButton:hover {
+  color: var(--color-text, #111827);
+}
+
+.rightIconButton:focus {
+  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline-offset: 2px;
+}
+
+/* Input with icons padding adjustments */
+.hasLeftIcon {
+  padding-left: 2.5rem;
+}
+
+.hasRightIcon {
+  padding-right: 2.5rem;
+}
+
+.hasRightIconButton {
+  padding-right: 3rem;
+}
+
+/* Helper text */
+.helperText {
+  font-size: var(--font-size-sm, 0.875rem);
+  line-height: var(--line-height-normal, 1.5);
+  color: var(--color-text-muted, #6b7280);
+}
+
+.helperText.error {
+  color: var(--color-error-500, #ef4444);
+}
+
+.helperText.success {
+  color: var(--color-success-600, #059669);
+}
+
+/* Textarea specific styles */
+.textarea {
+  resize: vertical;
+  min-height: 6rem;
+  padding-top: var(--spacing-3, 0.75rem);
+  padding-bottom: var(--spacing-3, 0.75rem);
+  line-height: var(--line-height-relaxed, 1.75);
+}
+
+/* Full width */
+.fullWidth {
+  width: 100%;
+}
