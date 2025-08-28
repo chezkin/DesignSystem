@@ -24,7 +24,7 @@
 }
 
 .switch:focus {
-  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline: 2px solid var(--color-focus, #3b82f6);
   outline-offset: 2px;
 }
 
@@ -130,7 +130,7 @@
 }
 
 .checkbox:focus {
-  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline: 2px solid var(--color-focus, #3b82f6);
   outline-offset: 2px;
 }
 
@@ -230,7 +230,7 @@
 }
 
 .radio:focus {
-  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline: 2px solid var(--color-focus, #3b82f6);
   outline-offset: 2px;
 }
 

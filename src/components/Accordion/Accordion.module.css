@@ -1,11 +1,13 @@
 .accordion {
   border: 1px solid var(--color-border, #e5e7eb);
   border-radius: var(--radius-lg, 0.5rem);
+  background-color: var(--color-surface-elevated, #ffffff);
   overflow: hidden;
+  box-shadow: var(--shadow-sm, 0 1px 2px 0 rgb(0 0 0 / 0.05));
 }
 
 .accordionItem {
-  border-bottom: 1px solid var(--color-border, #e5e7eb);
+  border-bottom: 1px solid var(--color-border-subtle, #f3f4f6);
 }
 
 .accordionItem:last-child {
@@ -31,11 +33,11 @@
 }
 
 .accordionHeader:hover {
-  background-color: var(--color-gray-50, #f9fafb);
+  background-color: var(--color-surface, #f9fafb);
 }
 
 .accordionHeader:focus {
-  outline: 2px solid var(--color-primary-500, #3b82f6);
+  outline: 2px solid var(--color-focus, #3b82f6);
   outline-offset: -2px;
 }
 
