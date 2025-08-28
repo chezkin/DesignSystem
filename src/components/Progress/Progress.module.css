@@ -1,0 +1,75 @@
+.progressContainer {
+  width: 100%;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-gray-200, #e5e7eb);
+  border-radius: var(--radius-full, 9999px);
+  overflow: hidden;
+  position: relative;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: var(--color-primary-500, #3b82f6);
+  border-radius: var(--radius-full, 9999px);
+  transition: width var(--transition-slow, 300ms ease);
+}
+
+.small {
+  height: 4px;
+}
+
+.medium {
+  height: 8px;
+}
+
+.large {
+  height: 12px;
+}
+
+.success .progressFill {
+  background-color: var(--color-success-500, #10b981);
+}
+
+.warning .progressFill {
+  background-color: var(--color-warning-500, #f59e0b);
+}
+
+.error .progressFill {
+  background-color: var(--color-error-500, #ef4444);
+}
+
+.spinner {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid var(--color-gray-200, #e5e7eb);
+  border-top: 2px solid var(--color-primary-500, #3b82f6);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.spinnerLarge {
+  width: 2rem;
+  height: 2rem;
+  border-width: 3px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.label {
+  font-family: var(--font-family-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: var(--font-size-sm, 0.875rem);
+  color: var(--color-text, #111827);
+  margin-bottom: var(--spacing-2, 0.5rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
