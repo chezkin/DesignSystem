@@ -8,3 +8,7 @@ export * from './Card';
 export * from './Toast';
 export * from './Progress';
 export * from './Tabs';
+export * from './Modal';
+export * from './Tooltip';
+export * from './Accordion';
+export * from './Dropdown';
